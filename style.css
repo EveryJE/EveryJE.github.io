@@ -1,0 +1,46 @@
+:root {
+  --violet: #581c78;
+  --orange: #f29424;
+  --slate: #607a94;
+  --ink: #16151c;
+  --muted: #5d5a66;
+  --line: #e7e4ec;
+  --bg: #faf9fc;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+a { color: var(--violet); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+header.top { display: flex; align-items: center; gap: 12px; padding: 22px 0; }
+header.top img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12); }
+header.top b { font-size: 18px; letter-spacing: -0.01em; }
+header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; }
+header.top nav a { color: var(--muted); text-decoration: none; }
+header.top nav a:hover { color: var(--ink); }
+.hero { padding: 56px 0 40px; }
+.hero h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 14px; }
+.hero h1 span { color: var(--violet); }
+.hero p { font-size: 19px; color: var(--muted); max-width: 620px; margin: 0; }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 28px 0 48px; }
+.app { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+.app img { width: 52px; height: 52px; border-radius: 13px; box-shadow: 0 1px 4px rgb(0 0 0 / 0.12); }
+.app h2 { font-size: 20px; margin: 14px 0 6px; }
+.app p { margin: 0; color: var(--muted); }
+.app.media { border-top: 4px solid var(--violet); }
+.app.office { border-top: 4px solid var(--slate); }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; padding: 8px 0 48px; }
+.points h3 { font-size: 16px; margin: 0 0 4px; }
+.points p { margin: 0; color: var(--muted); font-size: 15px; }
+footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+article { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 36px clamp(20px, 5vw, 48px); margin: 12px 0 40px; }
+article h1 { font-size: 32px; letter-spacing: -0.02em; margin: 0 0 4px; }
+article .date { color: var(--muted); margin: 0 0 28px; }
+article h2 { font-size: 19px; margin: 30px 0 8px; }
+article ul { padding-left: 22px; }
+article li { margin: 6px 0; }

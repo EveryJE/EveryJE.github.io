@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Tooji</title>
+  <meta name="description" content="How Tooji handles a church's data and Google Drive backups.">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <img src="../tooji-media.svg" alt="">
+      <b>Tooji</b>
+      <nav><a href="../">Home</a><a href="mailto:cobbah.manuel@gmail.com">Contact</a></nav>
+    </header>
+
+    <article>
+      <h1>Privacy policy</h1>
+      <p class="date">Effective 10 December 2026</p>
+
+      <p>Tooji is desktop software for churches: <strong>Tooji Office</strong> and <strong>Tooji Media Guy</strong>. This policy explains what happens to the information a church keeps in Tooji. In short: it stays on the church's own computer, and we, the people who make Tooji, do not receive it.</p>
+
+      <h2>Where the church's data is kept</h2>
+      <ul>
+        <li>Members, attendance, giving, messages, services, songs, pictures and settings are saved in a database on the computer where Tooji is installed, in the Windows user's own app data folder.</li>
+        <li>Tooji has no account system on the internet. Sign-in accounts are made and checked on that computer. Passwords and recovery keys are stored only as one-way hashes (Argon2id), never as plain text.</li>
+        <li>We do not run servers that collect, store or analyse a church's data, and Tooji contains no advertising or usage tracking.</li>
+      </ul>
+
+      <h2>Google Drive backups (optional)</h2>
+      <p>A church may connect its own Google account to keep backups in its own Google Drive. When it does:</p>
+      <ul>
+        <li>Tooji asks Google for permission to <strong>see, create and delete only the Drive files Tooji itself creates</strong> (the <code>drive.file</code> permission), and for the account's email address, which Tooji shows so the church knows which Drive is connected. Tooji cannot see or change any other file in the Drive.</li>
+        <li>Each backup is <strong>encrypted on the computer with the church's own passphrase</strong> before it is uploaded. Google, and we, cannot read it.</li>
+        <li>Tooji uses this access only to upload, list, download and delete its own backups, at the church's request. The Google sign-in is kept in Windows Credential Manager on that computer, and the information is not sent to us or to anyone else.</li>
+        <li>The church can disconnect Google Drive in Tooji (Settings › Backup) at any time, and can remove Tooji's access in its Google Account under <a href="https://myaccount.google.com/permissions">Third-party apps &amp; services</a>.</li>
+      </ul>
+      <p>Tooji's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Other services a church may choose to use</h2>
+      <ul>
+        <li><strong>Text and WhatsApp messages:</strong> if the church sets up a messaging provider (for example Arkesel for SMS, or WhatsApp through Meta), the messages it sends and the recipients' phone numbers go to that provider to be delivered, under the provider's own terms.</li>
+        <li><strong>Bibles and hymnals:</strong> when a church downloads a Bible or hymnal, Tooji fetches those public files from GitHub. No church data is sent.</li>
+        <li><strong>Backup files:</strong> a church can save an encrypted backup file anywhere it chooses, such as a USB drive. Keeping that file safe is up to the church.</li>
+      </ul>
+
+      <h2>Removing data</h2>
+      <p>Uninstalling Tooji keeps the church's data unless “Church data on this computer” is ticked in the uninstaller. Backups in Google Drive stay in the church's Drive until the church deletes them.</p>
+
+      <h2>Children</h2>
+      <p>A church may record its members, including children, for its own pastoral care. That information stays on the church's computer under the church's responsibility, as described above.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:cobbah.manuel@gmail.com">cobbah.manuel@gmail.com</a>.</p>
+    </article>
+
+    <footer>
+      <span>© 2026 Tooji</span>
+      <a href="../">Home</a>
+      <a href="mailto:cobbah.manuel@gmail.com">cobbah.manuel@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
